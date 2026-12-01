@@ -1,5 +1,5 @@
 {
- "key": "8a8de8a8",
+ "key": "5b17ea3f",
  "stars": 0,
  "contributions": 40,
  "repos": 3,
@@ -7,7 +7,7 @@
  "languages": [
   [
    "HTML",
-   118717
+   121869
   ]
  ],
  "days": [
@@ -94,9 +94,13 @@
    {
     "c": 6,
     "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
     "today": true
    },
-   null,
    null,
    null,
    null,
