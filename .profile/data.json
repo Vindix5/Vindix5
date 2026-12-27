@@ -1,13 +1,13 @@
 {
- "key": "e237cbd4",
+ "key": "b26b77dd",
  "stars": 0,
- "contributions": 54,
- "repos": 4,
+ "contributions": 46,
+ "repos": 3,
  "followers": 0,
  "languages": [
   [
    "HTML",
-   125801
+   87789
   ],
   [
    "Java",
@@ -91,7 +91,7 @@
   ],
   [
    {
-    "c": 0,
+    "c": 1,
     "day": 27,
     "today": true
    },
@@ -104,8 +104,8 @@
   ]
  ],
  "streak": {
-  "current": 0,
-  "longest": 3
+  "current": 1,
+  "longest": 2
  },
  "pins": [],
  "all": [
@@ -121,15 +121,6 @@
   {
    "name": "VindixRelease",
    "url": "https://github.com/Vindix5/VindixRelease",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "Vindix-Team",
-   "url": "https://github.com/Vindix5/Vindix-Team",
    "text": "",
    "fork": false,
    "stars": 0,
