@@ -71,6 +71,10 @@
             "label": "Lua"
           },
           {
+            "icon": "brand:html5",
+            "label": "HTML"
+          },
+          {
             "icon": "brand:godotengine",
             "label": "Godot engine"
           },
